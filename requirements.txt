@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+pandas
+numpy
+python-dotenv
+bcrypt
+authlib
+starlette
+httpx
+scikit-learn
+lightgbm
+pydantic
+pydantic-settings
